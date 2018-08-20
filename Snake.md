@@ -27,7 +27,7 @@ SnakeGame game = new SnakeGame();
 ## Getting Updates <a name="Snake-Getting-Updates"> </a>
 Snake is a form of realtime game, for more information how this is handled by Albot.Online see [Realtime Games](https://www.albot.online/the-basics/).
 
-Whenever you wish to retreive the latest state of the game you use the **SnakeGame.getNextBoard()**. This is a blocking call, so it will block your current thread until a new update is available.
+Whenever you wish to retrieve the latest state of the game you use the **SnakeGame.GetNextBoard()**. This is a blocking call, so it will block your current thread until a new update is available.
 ```cs
 SnakeBoard board = game.GetNextBoard()
 ```
