@@ -61,7 +61,8 @@ Example Output:
 {'x': 2, 'y': 2}
 ```
 ### Print Board
-Prints a visual representation of the current board to the console. If you wish you can specify a name for the printed board.
+Prints a visual representation of the current board to the console. If you wish you can specify a name for the printed board. Every cell is in one of the four states:<br>
+_(**'P'** = Player, **'E'** = Enemy, **'X'** = Blocked, **'0'** = Empty)_
 ```cs
 board.PrintBoard("My current board")
 ```
