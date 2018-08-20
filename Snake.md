@@ -10,6 +10,7 @@
 * [Simulating Moves](#Snake-Simulating-Moves)
 * [Evaluating Boards](#Snake-Evaluating-Boards)
 * [Restarting](#Snake-Restarting)
+* [PlayGame Function](#Snake-PlayGame-Function)
 <br>
 
 ## Game Rules <a name="Snake-Game-Rules"> </a>
@@ -164,3 +165,21 @@ playerWon
 
 ## Restarting <a name="Snake-Restarting"> </a>
 To have your bot automatically restart the game you can make use of the function **game.RestartGame()**
+
+## PlayGame Function <a name="Conn4-PlayGame-Function"> </a>
+If you do not wish to handle the game loop as well as sending and receiving the state of the game, you should use the PlayGame function. <br>
+Create a function, which takes the current board as argument and returns a move to make. Then you pass that function into the PlayGame function. This will put your logic right into a complete game loop!
+<br><br>If we have a function which produces a random legal move like so:
+```cs
+static string RandomMove(SnakeBoard currentBoard) {
+    List<string> possibleMoves = game.GetPossibleMoves(currentBoard);
+
+    int randomIndex = rnd.Next(0, possibleMoves.Count);
+    return possibleMoves[randomIndex]; // Return the random, but legal move
+}
+```
+Then we can just call PlayGame, passing this function. The function takes a boolean as well. If this is set to true, the game will try to restart automatically after the game has ended. It is required that the opponent does so as well for the game to restart (client bots always want to play more). If it is set to false, the game loop will terminate after the game has ended. <br><br>
+So to play an entire game:
+```cs
+game.PlayGame(RandomMove, false);
+```
