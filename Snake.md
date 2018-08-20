@@ -166,7 +166,7 @@ playerWon
 ## Restarting <a name="Snake-Restarting"> </a>
 To have your bot automatically restart the game you can make use of the function **game.RestartGame()**
 
-## PlayGame Function <a name="Conn4-PlayGame-Function"> </a>
+## PlayGame Function <a name="Snake-PlayGame-Function"> </a>
 If you do not wish to handle the game loop as well as sending and receiving the state of the game, you should use the PlayGame function. <br>
 Create a function, which takes the current board as argument and returns a move to make. Then you pass that function into the PlayGame function. This will put your logic right into a complete game loop!
 <br><br>If we have a function which produces a random legal move like so:
