@@ -14,7 +14,7 @@
 <br>
 
 ## Game Rules <a name="Conn4-Game-Rules"> </a>
-For information about the game, controlls and its rules see the [official documentation](https://www.albot.online/connect4-1/).
+For information about the game, controlls and its rules see the [official documentation](https://www.albot.online/connect4/).
 <br>
 <br><br>
 
