@@ -28,7 +28,7 @@ Connect4Game game = new Connect4Game();
 ## Getting Updates <a name="Conn4-Getting-Updates"> </a>
 Connect4 is a turn based game, for more information how this is handled by Albot.Online see [Turn Based Games](https://www.albot.online/the-basics/).
 
-Whenever you wish to retrieve the latest state of the game you use the **game.WaitForNextGameState()**. This is a blocking call, so it will block your current thread until a new update is available. 
+Whenever you wish to retrieve the latest state of the game you use the **game.WaitForNextGameState()**. This is a blocking call, so it will block your current thread until a new update is available. After this, the current board will be available via the public variable **game.currentBoard**.
 ```cs
 game.WaitForNextGameState();
 Connect4Board board = game.currentBoard;
