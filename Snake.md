@@ -86,7 +86,7 @@ X X 0 0 0 0 0 0 0 0
 <br><br>
 
 ## Game Over <a name="Snake-Game-Over"> </a>
-The board state is returned when calling game.WaitForNextGameState(), this is effective when checking for game over in the game loop! When the game ends, the board state received is going to be "playerWon", "enemyWon" or "draw". Here is a convenient way of getting the new state and checking for game over:
+The board state is returned when calling **game.WaitForNextGameState()**, this is effective when checking for game over in the game loop! When the game ends, the board state received is going to be "playerWon", "enemyWon" or "draw". Here is a convenient way of getting the new state and checking for game over:
 ```cs
 while(game.WaitForNextGameState() == BoardState.ongoing)
     // PlayGame()
