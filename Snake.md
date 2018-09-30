@@ -49,7 +49,7 @@ Both ***player*** and ***enemy*** can be accessed directly, both having the thre
 _(**'dir'** = currentDirection, **'x'** = X-Position, **'y'** = Y-Position)_
 ```cs
 Placement p = board.player; // Placement is a struct inside the class SnakeStructs
-if(! board.CellBlocked(p.x + 1, p.y) && p.dir != 'left') // Go right if the right cell is empty and it's reachable
+if(! board.CellBlocked(p.x + 1, p.y) && p.dir != "left") // Go right if the right cell is empty and it's reachable
     game.MakeMove("right");
 ```
 ### Blocked list
@@ -112,7 +112,7 @@ Console.WriteLine(possibleMoves);
 ```
 Example result:
 ```cs
-['left', 'up', 'right']
+["left", "up", "right"]
 ```
 <br><br>
 
@@ -120,7 +120,7 @@ Example result:
 To simulate a theoretical move you can make use of the **game.SimulateMove(board, playerDir, enemyDir)** that returns a new theoretical board.
 ```cs
 board.PrintBoard("Original board")
-SnakeBoard simBoard = game.SimulateMove(board, 'right', 'down')
+SnakeBoard simBoard = game.SimulateMove(board, "right", "down")
 simBoard.PrintBoard("Simulated board")
 ```
 Example output:
